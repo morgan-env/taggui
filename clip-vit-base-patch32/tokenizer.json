@@ -61,14 +61,8 @@
   },
   "post_processor": {
     "type": "RobertaProcessing",
-    "sep": [
-      "<|endoftext|>",
-      49407
-    ],
-    "cls": [
-      "<|startoftext|>",
-      49406
-    ],
+    "sep": ["<|endoftext|>", 49407],
+    "cls": ["<|startoftext|>", 49406],
     "trim_offsets": false,
     "add_prefix_space": false
   },
